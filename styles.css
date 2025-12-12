@@ -1,0 +1,106 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+margin: 0;
+background: #6B0E9D;
+color: #d8b6ff;
+font-family: Arial;
+}
+
+.header-grid {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 30px;
+background: #6B0E9D;
+}
+
+.logo {
+font-size: 24px;
+color: #e7c6ff;
+}
+
+.nav-horizontal a {
+margin: 0 10px;
+text-decoration: none;
+color: #d8b6ff;
+}
+
+.hero {
+text-align: center;
+padding: 80px;
+}
+
+.info {
+display: flex;
+justify-content: space-around;
+padding: 40px;
+}
+
+.foto {
+width: 250px;
+border-radius: 10px;
+}
+
+/* Portafolio */
+.grid-portfolio {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 20px;
+padding: 20px;
+}
+
+.card img {
+width: 100%;
+border-radius: 10px;
+}
+
+.carrusel2 {
+display: flex;
+justify-content: center;
+gap: 20px;
+padding: 40px;
+}
+
+/* Contacto */
+.contacto {
+padding: 40px;
+}
+
+.contenedor-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;  
+  margin-top: 30px;    
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+}
+
+.formulario input,
+.formulario textarea {
+  margin: 8px 0;
+  padding: 10px;
+  background: #FFFFFF;
+  border: none;
+  color: black; 
+}
+
+.formulario button {
+  padding: 10px;
+  background: purple;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+.mapa {
+width: 400px;
+height: 300px;
+margin-top: 20px;
+}

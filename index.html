@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mi Sitio</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.png">
+
+  <style>
+    :root{
+      --bg:#6B0E9D;
+      --panel:#purple;
+      --accent:#cc99ff;
+      --text:#e6ccff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.4}
+  </style>
+</head>
+	 
+<body>
+	<main>
+ <section class="hero" id="hero">
+    <h1>¡Hola!</h1>
+    <p>Bienvenido a mi página web, echa un vistazo...</p>
+
+    <div class="cta-row">
+	  <a href="acerca de mi.html" style="padding:8px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);text-decoration:none;color:inherit">Acerca de mí</a>
+      <a class="cta" href="portafolio.html" style="padding:8px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);text-decoration:none;color:inherit">Portafolio</a>
+      <a href="contacto.html" style="padding:8px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);text-decoration:none;color:inherit">Contáctame</a>
+    </div>
+  </section>
+    <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:center">
+      <img src="media/hamster.jpg" alt="Foto" style="width:450px; border-radius:8px; object-fit:cover; height:350px; box-shadow:0 8px 20px rgba(0,0,0,0.5); display:block; margin-left:auto; margin-right:auto; margin-top:10px;">
+    </div>
+</main>
+	
+	<footer>
+  © <span id="anio"></span> Mi Sitio • Luisa Lopez
+</footer>
+	<script>
+		
+  const menuToggle = document.getElementById('menuToggle');
+  const mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', ()=> mainNav.classList.toggle('show'));
+
+  document.getElementById('anio').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
